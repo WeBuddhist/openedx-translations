@@ -24195,3 +24195,46 @@ msgstr ""
 
 msgid "Privacy Policy for WeBuddhist Academy"
 msgstr ""
+
+msgid "Main menu"
+msgstr ""
+
+msgid "Know more"
+msgstr ""
+
+msgid "Campuses"
+msgstr ""
+
+msgid "Start a Campus"
+msgstr ""
+
+msgid "Site footer"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Your account"
+msgstr ""
+
+msgid "Change language"
+msgstr ""
+
+#, python-brace-format
+msgid "© {year} WeBuddhist Academy. All rights reserved."
+msgstr ""
+
+msgid "Learn"
+msgstr ""
+
+msgid "Download our app"
+msgstr ""
+
+msgid "Social media"
+msgstr ""
+
+msgid "Sysadmin"
+msgstr ""
+
+msgid "A global platform for authentic Buddhist education, connecting students with qualified teachers and institutions."
+msgstr ""
