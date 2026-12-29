@@ -13,17 +13,30 @@
   "appDatesShiftDueDatesTitle": "Missed Some Deadlines?",
   "authorizationApple": "Apple",
   "authorizationContinueWith": "Continue with:",
+  "authorizationContinueWithProvider": "Continue with {provider}",
+  "@authorizationContinueWithProvider": {
+    "description": "On a button for signing in with an account from somewhere else. The provider is Google or Apple. Apple allows only its own wording, which is on developer.apple.com under 'Sign in with Apple'.",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
   "authorizationErrorAccountNotRegistered": "This {provider} account is not linked with any {appName} account. Please register.",
   "authorizationErrorDisabledAccount": "Your account is disabled. Please contact customer support for assistance.",
   "authorizationErrorInvalidEmailAddress": "Invalid email address",
   "authorizationErrorInvalidEmailAddressOrUsername": "Invalid email or username",
   "authorizationErrorInvalidPasswordLength": "Invalid password length",
   "authorizationFacebook": "Facebook",
-  "authorizationForgotCheckDescription": "We have sent a password recover instructions to your email",
+  "authorizationForgotCheckDescription": "We have sent password recovery instructions to your email",
   "authorizationForgotCheckTitle": "Check your email",
   "authorizationForgotDescription": "Please enter your log-in or recovery email address below and we will send you an email with instructions.",
   "authorizationForgotRequest": "Reset password",
   "authorizationForgotTitle": "Forgot password",
+  "authorizationForgotTooManyTries": "Too many tries. Please try again later. It can take up to an hour.",
+  "@authorizationForgotTooManyTries": {
+    "description": "Shown when the server refuses another email to reset a password. It allows one try a minute from each internet connection and two an hour for each address, and counts the tries it refuses."
+  },
   "authorizationGoogle": "Google",
   "authorizationLastSignIn": "Last sign in",
   "authorizationLearningSitesAddSite": "Add a Learning Site",
@@ -43,6 +56,14 @@
   "authorizationOr": "Or",
   "authorizationOrRegisterWith": "Or register below:",
   "authorizationOrSignInWith": "Or sign in with email:",
+  "authorizationSignInAccountReady": "Your account is ready. Please sign in.",
+  "@authorizationSignInAccountReady": {
+    "description": "Shown when an account was made but the app could not sign in to it by itself."
+  },
+  "authorizationSignInAppRefused": "This app can't sign in to the server right now",
+  "@authorizationSignInAppRefused": {
+    "description": "Shown when the server refuses the app itself, whoever the learner is."
+  },
   "authorizationSignInChange": "Change",
   "authorizationSignInEmail": "Email",
   "authorizationSignInEmailOrUsername": "Email or username",
@@ -83,18 +104,57 @@
   "@authorizationSignInWrongPassword": {
     "description": "Shown when sign-in is refused."
   },
+  "authorizationSignUpAccountRefused": "We couldn't check your {provider} account. Please go back and try again.",
+  "@authorizationSignUpAccountRefused": {
+    "description": "When someone creates an account with Google or Apple, and too much time has passed since they chose it",
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
   "authorizationSignUpCreateAccountBtn": "Create account",
   "authorizationSignUpHideFields": "Hide optional fields",
   "authorizationSignUpMarketingEmailTitle": "I agree that {appName} may send me marketing messages.",
+  "authorizationSignUpMissing": "Please fill this in",
+  "@authorizationSignUpMissing": {
+    "description": "Shown under a field of the sign-up form that was left empty."
+  },
   "authorizationSignUpShowFields": "Show optional fields",
   "authorizationSignUpSubtitle": "Create an account to start learning today!",
   "authorizationSignUpSuccessSigninLabel": "You've successfully signed in.",
   "authorizationSignUpSuccessSigninSublabel": "We just need a little more information before you start learning.",
+  "authorizationSignUpTooLong": "Use no more than {count} characters",
+  "@authorizationSignUpTooLong": {
+    "description": "Shown under a field of the sign-up form.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "authorizationSignUpTooManyTries": "Too many tries. Please try again later",
+  "@authorizationSignUpTooManyTries": {
+    "description": "Shown when the server takes no more new accounts from this internet connection. It can last for days."
+  },
+  "authorizationSignUpTooShort": "Use at least {count} characters",
+  "@authorizationSignUpTooShort": {
+    "description": "Shown under a field of the sign-up form.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "authorizationStartupExploreAllCourses": "Explore all courses",
   "authorizationStartupInfoMessage": "Buddhist studies, Tibetan language, and global skills made accessible anywhere.",
   "authorizationStartupSearchPlaceholder": "Search our course catalog",
   "authorizationStartupSearchTitle": "What do you want to learn?",
   "authorizationStartupTitle": "Start",
+  "coreAccessibilityPleaseWait": "Please wait",
+  "@coreAccessibilityPleaseWait": {
+    "description": "Read aloud by screen readers while the app sends something."
+  },
   "coreAccessibilityShowPassword": "Show password",
   "coreAlertAccept": "Accept",
   "coreAlertAdd": "Add",
@@ -687,6 +747,10 @@
   "profileOptionsUseRelativeDates": "Use relative dates",
   "profilePrivacy": "Privacy policy",
   "profileSettings": "Settings",
+  "profileSettingsLanguageTitle": "Language",
+  "@profileSettingsLanguageTitle": {
+    "description": "Names the setting for the language of the app."
+  },
   "profileSettingsQuality360Description": "Lower data usage",
   "profileSettingsQuality360Title": "360p",
   "profileSettingsQuality540Title": "540p",
@@ -696,6 +760,22 @@
   "profileSettingsQualityAutoTitle": "Auto",
   "profileSettingsTapToInstall": "Tap to install required app update",
   "profileSettingsTapToUpdate": "Tap to update to version",
+  "profileSettingsThemeDark": "Dark",
+  "@profileSettingsThemeDark": {
+    "description": "Dark colours."
+  },
+  "profileSettingsThemeLight": "Light",
+  "@profileSettingsThemeLight": {
+    "description": "Light colours."
+  },
+  "profileSettingsThemeSystem": "Same as phone",
+  "@profileSettingsThemeSystem": {
+    "description": "The app is light or dark as the phone is."
+  },
+  "profileSettingsThemeTitle": "Theme",
+  "@profileSettingsThemeTitle": {
+    "description": "Names the setting for light or dark colours."
+  },
   "profileSettingsUpToDate": "Up-to-date",
   "profileSettingsVersion": "Version:",
   "profileSettingsVideo": "Video settings",
