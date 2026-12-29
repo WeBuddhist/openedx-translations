@@ -8252,19 +8252,19 @@ msgid "Code Editor"
 msgstr "ཨང་བརྡ་རྩོམ་སྒྲིག་བྱེད་ས།"
 
 msgid "About Us"
-msgstr "O nama"
+msgstr "ང་ཚོའི་སྐོར།"
 
 msgid "Centers"
-msgstr "Centri"
+msgstr "ལྟེ་གནས་ཁག"
 
 msgid "My Wishlist"
-msgstr "Moj željeni popis"
+msgstr "ངའི་འདོད་ཐོ།"
 
 msgid "You have no courses in your wishlist."
-msgstr "Nemate nijedan kurs u vašem željenom popisu."
+msgstr "ཁྱེད་ཀྱི་འདོད་ཐོའི་ནང་སློབ་ཚན་གང་ཡང་མེད།"
 
 msgid "Open Course"
-msgstr "Otvoreni kurs"
+msgstr "སློབ་ཚན་ལ་ལྟ་བ།"
 
 msgid "Go to main page"
 msgstr "ངོས་དོན་ཤོག་ངོས་ལ་ཕེབས།"
@@ -8276,7 +8276,7 @@ msgid "Hi {username}, Welcome to {platform_name}"
 msgstr "{username} ཁྱོད་ལ་ {platform_name} ཕེབས་པར་དགའ་བསུ་ཞུ།"
 
 msgid "Wishlist"
-msgstr "འདུག་བཟུང་བར་བཀོད་ཀྱི་མཐུད"
+msgstr "འདོད་ཐོ།"
 
 msgid "Main Page"
 msgstr "དབང་བའི་མིང་མང"
@@ -8289,3 +8289,58 @@ msgstr "དགོན་པའི་མཐོང་ཁང་མི་འགྱོ
 
 msgid "Course Categories"
 msgstr "མཚན་འབེབས་སྒོ་རིག"
+
+msgid "Explore Courses"
+msgstr "སློབ་ཚན་རྣམས་སྔོགས།"
+
+msgid "Profile"
+msgstr "ངོ་སྤྲོད་སྙིང་བསྡུས།"
+
+msgid "Main menu"
+msgstr "ཐོ་གཞུང་གཙོ་བོ།"
+
+msgid "Know more"
+msgstr "རྒྱུས་ལོན་མང་ཙམ་བྱོས།"
+
+msgid "Campuses"
+msgstr "སློབ་གླིང་ཁག།"
+
+msgid "Start a Campus"
+msgstr "སློབ་གླིང་གསར་འཛུགས་བྱེད།"
+
+msgid "Site footer"
+msgstr "ཤོག་ངོས་ཀྱི་གཤམ་འོག"
+
+msgid "Menu"
+msgstr "ཐོ་གཞུང་།"
+
+msgid "Your account"
+msgstr "ཁྱེད་ཀྱི་ཁ་བྱང་།"
+
+msgid "Change language"
+msgstr "སྐད་ཡིག་བརྗེ།"
+
+#, python-brace-format
+msgid "© {year} WeBuddhist Academy. All rights reserved."
+msgstr "© {year} WeBuddhist Academy བདག་དབང་ཆ་ཚང་ཡོད།"
+
+msgid "Register for free"
+msgstr "རིན་མེད་ཐོ་འགོད།"
+
+msgid "Learn"
+msgstr "སློབ་སྦྱོང་།"
+
+msgid "Download our app"
+msgstr "ང་ཚོའི་མཉེན་ཆས་ཕབ་ལེན་བྱོས།"
+
+msgid "Social media"
+msgstr "སྤྱི་ཚོགས་དྲ་རྒྱ།"
+
+msgid "Company"
+msgstr "ཚོགས་པ།"
+
+msgid "Sysadmin"
+msgstr "མ་ལག་འཛིན་སྐྱོང་།"
+
+msgid "A global platform for authentic Buddhist education, connecting students with qualified teachers and institutions."
+msgstr "ནང་ཆོས་སློབ་གཉེར་ཚད་ལྡན་གྱི་འཛམ་གླིང་སྡིངས་ཆ་ཞིག་སྟེ། སློབ་ཕྲུག་རྣམས་དགེ་རྒན་ཚད་ལྡན་དང་སློབ་གཉེར་ཁང་དང་འབྲེལ་མཐུད་བྱེད།"
