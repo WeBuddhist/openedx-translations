@@ -544,6 +544,15 @@
   "dashboardLearnDropdownMenuCourses": "Courses",
   "dashboardLearnDropdownMenuPrograms": "Programs",
   "dashboardLearnNoCoursesViewFindACourse": "Find a Course",
+  "dashboardLearnMissingCourses": "{count, plural, one{{count} of your courses couldn't be loaded.} other{{count} of your courses couldn't be loaded.}}",
+  "@dashboardLearnMissingCourses": {
+    "description": "On the page with all courses, below the reason, such as no internet. The page shows the courses that the app does know.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "dashboardLearnNoCoursesViewNoCompletedCourses": "No Completed Courses",
   "dashboardLearnNoCoursesViewNoCourses": "No Courses",
   "dashboardLearnNoCoursesViewNoCoursesDescription": "You are not currently enrolled in any courses, would you like to explore the course catalog?",
