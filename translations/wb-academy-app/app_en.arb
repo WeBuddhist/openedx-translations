@@ -461,6 +461,10 @@
   "courseCourseDatesViewAllDates": "View all dates",
   "courseCourseDueToday": "Due Today",
   "courseCourseDueTomorrow": "Due Tomorrow",
+  "courseCourseHomeEnded": "This course has ended. You can still see the lessons, but most problems no longer take answers.",
+  "@courseCourseHomeEnded": {
+    "description": "At the top of a course whose end date has passed."
+  },
   "courseCourseLargestDownloadsDone": "Done",
   "courseCourseLargestDownloadsEdit": "Edit",
   "courseCourseLargestDownloadsRemoveDownloads": "Remove all downloads",
