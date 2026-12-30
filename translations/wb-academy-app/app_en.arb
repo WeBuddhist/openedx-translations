@@ -335,6 +335,18 @@
   "courseAccessibilityProgressVisualization": "Progress visualization showing {count} assignment categories",
   "courseAccessibilityRequiredGradeIndicator": "Required grade to pass indicator",
   "courseAccessibilityRequiredGradeToPass": "{percent} percent required to pass",
+  "courseAccessibilitySectionsCompleted": "{done} of {total} sections completed",
+  "@courseAccessibilitySectionsCompleted": {
+    "description": "What a screen reader says for “1/2 Sections Completed”.",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "courseAccessibilityShowCompletedSections": "Tap to show completed sections",
   "courseAccessibilityVideoNavigation": "Video Navigation",
   "courseAccessibilityVideoNavigationCount": "Video {number} from {total}",
@@ -425,6 +437,10 @@
   "courseCourseContainerVideos": "Videos",
   "courseCourseContentAll": "All",
   "courseCourseContentAssignments": "Assignments",
+  "courseCourseContentNoOpenAssignments": "No other assignments are open right now.",
+  "@courseCourseContentNoOpenAssignments": {
+    "description": "In the list of assignments of a course, when the learner completed all that are open, but others open later."
+  },
   "courseCourseContentVideos": "Videos",
   "courseCourseDatesAddCalendarPrompt": "Would you like to add the {appName} calendar \"{calendarName}\" ?\nYou can edit or remove the course calendar any time in Calendar or Settings",
   "courseCourseDatesAddCalendarTitle": "Add calendar",
@@ -527,6 +543,19 @@
   "courseHandoutsCellAnnouncementsTitle": "Announcements",
   "courseHandoutsCellHandoutsDescription": "Find important course information",
   "courseHandoutsCellHandoutsTitle": "Handouts",
+  "courseLockedContentDescription": "You must complete “{name}” to access this content.",
+  "@courseLockedContentDescription": {
+    "description": "On the page of a part of a course that is locked. {name} is the part to complete first.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "courseLockedContentGoToPrerequisite": "Go To Prerequisite",
+  "@courseLockedContentGoToPrerequisite": {
+    "description": "A button that leads to the part of a course to complete first."
+  },
   "courseNotAvaliableButton": "Open in browser",
   "courseNotAvaliableDescription": "Explore other parts of this course or view this on web.",
   "courseNotAvaliableTitle": "This interactive component isn't available on mobile",
