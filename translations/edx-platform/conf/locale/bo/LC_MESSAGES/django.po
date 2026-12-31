@@ -8344,3 +8344,9 @@ msgstr "མ་ལག་འཛིན་སྐྱོང་།"
 
 msgid "A global platform for authentic Buddhist education, connecting students with qualified teachers and institutions."
 msgstr "ནང་ཆོས་སློབ་གཉེར་ཚད་ལྡན་གྱི་འཛམ་གླིང་སྡིངས་ཆ་ཞིག་སྟེ། སློབ་ཕྲུག་རྣམས་དགེ་རྒན་ཚད་ལྡན་དང་སློབ་གཉེར་ཁང་དང་འབྲེལ་མཐུད་བྱེད།"
+
+msgid "Updates"
+msgstr "གསར་འགྱུར།"
+
+msgid "Breadcrumb"
+msgstr "ཤོག་ངོས་ཀྱི་གནས་ས།"
