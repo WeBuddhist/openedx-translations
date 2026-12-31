@@ -24238,3 +24238,6 @@ msgstr ""
 
 msgid "A global platform for authentic Buddhist education, connecting students with qualified teachers and institutions."
 msgstr ""
+
+msgid "Breadcrumb"
+msgstr ""
