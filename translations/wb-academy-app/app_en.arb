@@ -514,11 +514,32 @@
   "courseCoursewareFinish": "Finish",
   "courseCoursewareGoodWork": "Good job!",
   "courseCoursewareIsFinished": "“.",
+  "courseCoursewareLessonPosition": "{number} of {total}",
+  "@courseCoursewareLessonPosition": {
+    "description": "Says which lesson of a unit this is, such as \"2 of 5\".",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "courseCoursewareNext": "Next",
   "courseCoursewarePrevious": "Prev",
   "courseCoursewarePreviousFull": "Previous",
   "courseCoursewareResumeWith": "Resume with:",
   "courseCoursewareSection": "You've completed “",
+  "courseCoursewareSubsectionReached": "You've reached the end of “{subsectionName}”. Some of it isn't completed yet.",
+  "@courseCoursewareSubsectionReached": {
+    "description": "Shows at the end of a subsection that the learner hasn't completed.",
+    "placeholders": {
+      "subsectionName": {
+        "type": "String"
+      }
+    }
+  },
   "courseDownloadAllVideosDownloaded": "All videos downloaded",
   "courseDownloadChangeQualityAlert": "You cannot change the download video quality when all videos are downloading",
   "courseDownloadDownloadToDevice": "Download to device",
