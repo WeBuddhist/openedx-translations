@@ -599,6 +599,10 @@
   "courseOutlineViewCertificate": "View certificate",
   "courseSubtitlesTitle": "Subtitles",
   "courseVideoNavigationNoVideoTitle": "No Video Title",
+  "courseVideoNotPlayable": "This video doesn’t play in the app.",
+  "@courseVideoNotPlayable": {
+    "description": "Shows in place of a video, such as one that was removed."
+  },
   "dashboardEmptySubtitle": "You are not enrolled in any courses yet.",
   "dashboardHeaderCourses": "Courses",
   "dashboardHeaderWelcomeBack": "Welcome back. Let's keep learning.",
