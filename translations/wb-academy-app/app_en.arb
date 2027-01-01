@@ -514,6 +514,10 @@
   "courseCoursewareFinish": "Finish",
   "courseCoursewareGoodWork": "Good job!",
   "courseCoursewareIsFinished": "“.",
+  "courseCoursewareLeaveTitle": "Leave without submitting?",
+  "@courseCoursewareLeaveTitle": {
+    "description": "Asks a learner who leaves a problem or a poll after they filled something in. Below it: \"Changes you have made will be discarded.\""
+  },
   "courseCoursewareLessonPosition": "{number} of {total}",
   "@courseCoursewareLessonPosition": {
     "description": "Says which lesson of a unit this is, such as \"2 of 5\".",
@@ -531,6 +535,10 @@
   "courseCoursewarePreviousFull": "Previous",
   "courseCoursewareResumeWith": "Resume with:",
   "courseCoursewareSection": "You've completed “",
+  "courseCoursewareStay": "Stay",
+  "@courseCoursewareStay": {
+    "description": "The answer to \"Leave without submitting?\" that keeps the learner in the lesson. The other one is \"Leave\"."
+  },
   "courseCoursewareSubsectionReached": "You've reached the end of “{subsectionName}”. Some of it isn't completed yet.",
   "@courseCoursewareSubsectionReached": {
     "description": "Shows at the end of a subsection that the learner hasn't completed.",
